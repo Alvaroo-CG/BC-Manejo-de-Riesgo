@@ -1,6 +1,6 @@
 enum 50100 CR_RiskLevel
 {
-    Extensible = true;// Permite que otros partners añadan valores
+    Extensible = true;
 
     value(0; " ") { Caption = ' '; }
     value(1; Bajo) { Caption = 'Bajo'; }

@@ -2,7 +2,7 @@ page 50101 "CR_RiskSetup"
 {
     PageType = Card;
     SourceTable = "CR_RiskSetup";
-    UsageCategory = Administration; // Para que salga en la lupa
+    UsageCategory = Administration;
     ApplicationArea = All;
 
     layout
@@ -17,7 +17,6 @@ page 50101 "CR_RiskSetup"
         }
     }
 
-    // Código para asegurar que solo exista un registro
     trigger OnOpenPage()
     begin
         Rec.Reset();

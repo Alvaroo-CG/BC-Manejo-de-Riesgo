@@ -14,11 +14,10 @@ pageextension 50103 CustomerListRiskExt extends "Customer List"
 
     var
         StyleVar: Text;
-        RiskMgmt: Codeunit "CR_RiskManagement"; // Llamamos al experto
+        RiskMgmt: Codeunit "CR_RiskManagement";
 
     trigger OnAfterGetRecord()
     begin
-        // La página solo asigna, el cerebro decide el color
         StyleVar := RiskMgmt.GetRiskStyle(Rec."CR_Nivel de Riesgo");
     end;
 }
